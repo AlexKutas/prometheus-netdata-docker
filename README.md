@@ -8,6 +8,10 @@ Collection of Grafana dashboards built for Netdata metrics exposed via Prometheu
   - Grafana title: `Netdata System Overview (v1)`
   - Grafana uid: `netdata-system-overview-v1`
 
+## Dashboard Screenshot
+
+![Netdata System Overview (v1)](netdata-system-overview-v1.png)
+
 ## Requirements
 
 - Grafana 10+
